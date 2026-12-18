@@ -32,5 +32,4 @@ I also teach Gen AI to working professionals at MicroDegree.
 
 ## Earlier work
 
-[GynoGlance](https://github.com/neeravpatel10/GynoGlance) (team project, women's health app) ·
-[SmartERP](https://github.com/neeravpatel10/SmartERP) (college ERP)
+[GynoGlance](https://github.com/neeravpatel10/GynoGlance) (team project, women's health app)
