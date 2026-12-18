@@ -12,7 +12,7 @@ I also teach Gen AI to working professionals at MicroDegree.
 | Project | What it does | Built with |
 |---|---|---|
 | [Redwood Clearance](https://github.com/neeravpatel10/redwood-clearance) | A knowledge assistant that answers each user only from the documents they may see | Python, FastAPI, Next.js, Pinecone, Llama |
-| Customer Support Agent (private) | A supervisor agent routes each message to a specialist; refunds wait for a human | LangGraph, MCP, FastAPI, Supabase, Pinecone |
+| [Customer Support Agent](https://github.com/neeravpatel10/customer-support-agent) | A supervisor agent routes each message to a specialist; refunds wait for a human | LangGraph, MCP, FastAPI, Supabase, Pinecone |
 | [Harbor Ops](https://github.com/neeravpatel10/harbor-ops) | A multi-agent incident team where a human lead approves risky fixes | LangGraph, FastAPI, Next.js, Gemini |
 | [Scout](https://github.com/neeravpatel10/scout-ai-hiring-assistant) | A hiring assistant that backs every met requirement with a quote from the resume | Python, FastAPI, Next.js, LangChain, Ollama |
 
