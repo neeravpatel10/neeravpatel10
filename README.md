@@ -5,7 +5,7 @@
 I build RAG, AI agent and automation systems, mainly for banking and financial services.
 I also teach Gen AI to working professionals at MicroDegree.
 
-[LinkedIn](https://linkedin.com/in/neeravpatel10) · [Email](mailto:neeravpatel.28@gmail.com)
+[LinkedIn](https://linkedin.com/in/neerav-patel10) · [Email](mailto:neeravpatel.28@gmail.com)
 
 ## Projects
 
